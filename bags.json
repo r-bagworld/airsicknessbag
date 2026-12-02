@@ -186,7 +186,22 @@
     "ICAO": "APJ",
     "region": "Japan",
     "country": "Japan",
-    "year": "2013年-",
+    "year": "2026年-",
+    "description": "",
+    "new": true,
+    "images": [
+      "images/IMG_20261202_0001.jpg",
+      "images/IMG_20261202_0002.jpg"
+    ]
+  },
+  {
+    "airline": "Peach 🇯🇵",
+    "english": "Peach Aviation",
+    "IATA": "MM",
+    "ICAO": "APJ",
+    "region": "Japan",
+    "country": "Japan",
+    "year": "2013-2026年",
     "description": "",
     "new": false,
     "images": [
@@ -2483,7 +2498,7 @@
     "country": "Korea",
     "year": "2026年",
     "description": "",
-    "new": true,
+    "new": false,
     "images": [
       "images/IMG_20261023_0001.jpg",
       "images/IMG_20261023_0002.jpg"
@@ -2768,7 +2783,7 @@
     "country": "Viet Nam",
     "year": "2026年",
     "description": "",
-    "new": false,
+    "new": true,
     "images": [
       "images/IMG_20261103_0001.jpg",
       "images/IMG_20261103_0002.jpg"
@@ -2933,7 +2948,7 @@
     "country": "Malaysia",
     "year": "2020年代半ば",
     "description": "",
-    "new": true,
+    "new": false,
     "images": [
       "images/IMG_20260909_0001.jpg",
       "images/IMG_20260909_0002.jpg"
@@ -3518,7 +3533,7 @@
     "country": "UAE",
     "year": "2024年",
     "description": "",
-    "new": true,
+    "new": false,
     "images": [
       "images/IMG_20260829_0001.jpg",
       "images/IMG_20260829_0002.jpg"
@@ -3743,7 +3758,7 @@
     "country": "Réunion",
     "year": "2026年",
     "description": "",
-    "new": true,
+    "new": false,
     "images": [
       "images/IMG_20260811_0001.jpg",
       "images/IMG_20260811_0002.jpg"
@@ -4221,7 +4236,7 @@
     "ICAO": "AUA",
     "region": "Europe",
     "country": "Austria",
-    "year": "2010年代",
+    "year": "2010~20年代",
     "description": "",
     "new": false,
     "images": [
@@ -4335,13 +4350,28 @@
     ]
   },
   {
+    "airline": "KMマルタ航空 🇲🇹",
+    "english": "KM Malta Airlines",
+    "IATA": "KM",
+    "ICAO": "KMM",
+    "region": "Europe",
+    "country": "Malta",
+    "year": "2026年",
+    "description": "",
+    "new": true,
+    "images": [
+      "images/IMG_20261202_0003.jpg",
+      "images/IMG_20261202_0004.jpg"
+    ]
+  },
+  {
     "airline": "ブリュッセル航空 🇧🇪",
     "english": "Brussels Airlines",
     "IATA": "SN",
     "ICAO": "BEL",
     "region": "Europe",
     "country": "Bergium",
-    "year": "2024年",
+    "year": "2024年-",
     "description": "",
     "new": false,
     "images": [
@@ -4662,6 +4692,21 @@
     "images": [
       "images/IMG_20260328_0041.jpg",
       "images/IMG_20260328_0042.jpg"
+    ]
+  },
+  {
+    "airline": "クロアチア航空 🇭🇷",
+    "english": "Croatia Airlines",
+    "IATA": "OU",
+    "ICAO": "CTN",
+    "region": "Europe",
+    "country": "Croatia",
+    "year": "2026年",
+    "description": "",
+    "new": true,
+    "images": [
+      "images/IMG_20261202_0005.jpg",
+      "images/IMG_20261202_0006.jpg"
     ]
   },
   {
