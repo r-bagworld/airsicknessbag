@@ -2235,6 +2235,21 @@
     ]
   },
   {
+    "airline": "エバー航空 🇹🇼",
+    "english": "EVA Air",
+    "IATA": "BR",
+    "ICAO": "EVA",
+    "region": "East Asia",
+    "country": "Taiwan",
+    "year": "2000年代前半",
+    "description": "",
+    "new": true,
+    "images": [
+      "images/IMG_20261209_0001.jpg",
+      "images/IMG_20261209_0002.jpg"
+    ]
+  },
+  {
     "airline": "スターラックス航空 🇹🇼",
     "english": "Starlux Airlines",
     "IATA": "JX",
@@ -2783,7 +2798,7 @@
     "country": "Viet Nam",
     "year": "2026年",
     "description": "",
-    "new": true,
+    "new": false,
     "images": [
       "images/IMG_20261103_0001.jpg",
       "images/IMG_20261103_0002.jpg"
